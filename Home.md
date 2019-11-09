@@ -1,3 +1,1 @@
-This is my personal website
-
-contact me @: powellstefan100@gmail.com
+contact information: powellstefan100@gmail.com
